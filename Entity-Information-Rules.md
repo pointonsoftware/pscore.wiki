@@ -12,7 +12,9 @@ The following rules must be applied to each entity's information.
     - Gender
  - The following formats shall be followed:
     - Birthdate must be in DD/MM/YYYY form
+    - Birthdate must not be a date later than the current date
     - Gender must either be 'M' or 'F' only
+    - Names can only contain letters, hyphens, and periods (sorry Elon Musk)
 
 ### REQ3 - Personal ID
  - An entity (Person) may not have a Personal ID
