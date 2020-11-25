@@ -1,0 +1,31 @@
+The following rules must be applied to each entity's information.
+
+
+### REQ1 - PIN
+ - PIN must be a four-digit numeric value
+
+### REQ2 - Personal Information
+ - The following fields must not be empty:
+    - First Name
+    - Last Name
+    - Position
+    - Gender
+ - The following formats shall be followed:
+    - Birthdate must be in DD/MM/YYYY form
+    - Gender must either be 'M' or 'F' only
+
+### REQ3 - Personal ID
+ - An entity (Person) may not have a Personal ID
+ - If the entity has a Personal ID, the ID type and number fields must not be empty
+ - ID Type must only contain alphabet characters
+ - ID Number must be alphanumeric and can contain dashes
+
+### REQ4 - Contact Information
+ - Email address can be empty
+ - Email address must contain an "@" character
+ - Phone numbers can be empty
+ - Phone number must be an 11 digit numeric string
+
+### REQ5 - Address
+ - City/Town and Province must not be empty
+ - All fields can contain alphabet, numbers, dots, and dashes
