@@ -5,4 +5,4 @@ The Vision of Pointon Software is to reduce the number of businesses that are st
 
 Most of the Small and Medium Enterprises (SMEs) are still doing the manual way of accounting and inventory. The PSCORE project aims to provide a software engine for POS/Inventory software to lessen the work of developers in creating their own business management system.
 
-As a start, you may want to read the README file. The development setup and instruction are documented in the [developer guide.](https://github.com/pointonsoftware/pscore/tree/master/doc).
+As a start, you may want to read the README file. The development setup and instruction are documented in the [developer guide.](https://github.com/pointonsoftware/pscore/tree/master/doc)
