@@ -30,4 +30,5 @@ The following rules must be applied to each entity's information.
 
 ### REQ5 - Address
  - City/Town and Province must not be empty
- - All fields can contain alphabet, numbers, dots, and dashes
+ - City/Town, Province, and ZIP can contain alphabet, numbers, spaces, dots, and dashes
+ - Address lines can contain alphabet, numbers, spaces, dots, dashes, and commas
