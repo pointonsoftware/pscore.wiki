@@ -32,3 +32,6 @@ The following rules must be applied to each entity's information.
  - City/Town and Province must not be empty
  - City/Town, Province, and ZIP can contain alphabet, numbers, spaces, dots, and dashes
  - Address lines can contain alphabet, numbers, spaces, dots, dashes, and commas
+
+### REQ6 - Product
+ - All product fields are required (i.e. cannot be empty), except for the product description
