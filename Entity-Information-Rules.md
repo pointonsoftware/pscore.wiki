@@ -36,4 +36,4 @@ The following rules must be applied to each entity's information.
 ### REQ6 - Product
  - All product fields are required (i.e. cannot be empty), except for the product description
  - Stocks must be a positive integer
- - Prices must be a valid number up to two decimal places (for cents)
+ - Prices must be a valid number with two decimal places (for cents)
