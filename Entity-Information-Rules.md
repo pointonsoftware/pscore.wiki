@@ -37,3 +37,4 @@ The following rules must be applied to each entity's information.
  - All product fields are required (i.e. cannot be empty), except for the product description
  - Stocks must be a positive integer
  - Prices must be a valid number with two decimal places (for cents)
+ - Selling price must be greater than or equal to the original price
