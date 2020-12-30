@@ -11,7 +11,7 @@ The following rules must be applied to each entity's information.
     - Position
     - Gender
  - The following formats shall be followed:
-    - Birthdate must be in DD/MM/YYYY form
+    - Birthdate must be in YYYY/MM/DD form
     - Birthdate must not be a date later than the current date
     - Gender must either be 'M' or 'F' only
     - Names can only contain letters, hyphens, and periods (sorry Elon Musk)
