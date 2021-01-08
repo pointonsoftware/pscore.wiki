@@ -1,7 +1,9 @@
 The following rules must be applied to each entity's information.
 
 
-### REQ1 - PIN
+### REQ1 - System User Information
+ - User name format - [first-letter-of-fname][first-three-letters-of-lname][three-digit-unique-number]
+   - e.g. John Doe = JDOE123
  - PIN must be a four-digit numeric value
 
 ### REQ2 - Personal Information
